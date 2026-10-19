@@ -1,0 +1,13 @@
+<!-- 5 වෙනි ලිපිය (Blog Card 1) -->
+        <article class="blog-card">
+            <div class="card-image">
+                <!-- ලිපියට අදාළ ෆොටෝ එකක ලින්ක් එක මෙතනට දාන්න -->
+                <img src="" alt="Budgeting">
+            </div>
+            <div class="card-content">
+                <span class="card-category"></span>
+                <h2 class="card-title"> | </h2>
+                <p class="card-excerpt"></p>
+                <a href="article5.html" class="read-more">Read More <span>&rarr;</span></a>
+            </div>
+        </article>
